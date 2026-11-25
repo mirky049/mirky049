@@ -1,4 +1,4 @@
-## Hi there 👋
+## my first thing on github
 
 <!--
 **mirky049/mirky049** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
